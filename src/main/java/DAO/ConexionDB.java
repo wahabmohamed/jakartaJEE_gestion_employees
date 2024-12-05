@@ -6,6 +6,8 @@ import src.database.ConnectionDB;
 import src.modules.Employee;
 import src.modules.FicheSalaire;
 
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.List;
 
@@ -70,6 +72,11 @@ public class ConexionDB {
     public boolean updateSalaire(FicheSalaire ficheSalaire, int numFiche) {
         return connectionDB.updateSalaire(ficheSalaire, numFiche); // Update salary in the database
     }
+
+
+
+
+
 
 
 

@@ -41,10 +41,24 @@ public class LoginServlet extends HttpServlet {
             UserBean user = userDAO.authenticateUser(username, password);
 
             if (user != null) {
-                // Successful login - set user session and redirect
+                // Successful login - set user session
                 HttpSession session = request.getSession();
                 session.setAttribute("user", user);
-                response.sendRedirect("view/dashboard.jsp"); // Replace with your dashboard page
+
+                // Redirect based on the role
+                if ("admin".equalsIgnoreCase(user.getRole())) {
+                    response.sendRedirect("view/dashboardAdmin.jsp");
+                } else if ("user".equalsIgnoreCase(user.getRole())) {
+                    //HttpSession session = request.getSession();
+                    //session.setAttribute("matrucule", user.getMatrucule());
+                    int matrucule = user.getMatrucule();
+                    response.sendRedirect(request.getContextPath() + "/dashboardEmployee?matrucule=" + matrucule);
+
+
+                } else {
+                    // Unknown role - redirect to a generic error page
+                    response.sendRedirect("view/error.jsp?message=Unauthorized access");
+                }
             } else {
                 // Invalid login - redirect to login page with error message
                 response.sendRedirect("index.jsp?error=Invalid username or password");
@@ -58,5 +72,6 @@ public class LoginServlet extends HttpServlet {
     @Override
     public void destroy() {
         // Close database connection if necessary
+
     }
 }

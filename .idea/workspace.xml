@@ -9,16 +9,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="09c830c1-e7dc-422f-a3bb-5556065c575e" name="Changes" comment="version 4 : add dashboard.jsp">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/EmployeeServlet.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/SalaireServlet.java" afterDir="false" />
+    <list default="true" id="09c830c1-e7dc-422f-a3bb-5556065c575e" name="Changes" comment="version 5 : login and manager employee without premission , not a admin and employe">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/DashboardEmployeeServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/view/dashboardEmployee.jsp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/DAO/ConexionDB.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/DAO/ConexionDB.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/dashboard.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/dashboard.jsp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/gestionEmployer.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/gestionEmployer.jsp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/gestionSalaire.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/gestionSalaire.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/DAO/UserDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/DAO/UserDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/beans/UserBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/beans/UserBean.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/LoginServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/LoginServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/dashboard.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/dashboardAdmin.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/error.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/error.jsp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -70,7 +70,7 @@
     &quot;Tomcat Server.Tomcat 11.0.1.executor&quot;: &quot;Run&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Master-sdsi-s1/Architecture Logicial/tp/tp1/out/artifacts/tp1_jar/tp1.jar&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Master-sdsi-s1/Architecture Logicial/tp/tp1&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -311,6 +311,11 @@
       <workItem from="1733332034815" duration="17549000" />
       <workItem from="1733382478992" duration="317000" />
       <workItem from="1733384098319" duration="13743000" />
+      <workItem from="1733400581877" duration="4277000" />
+      <workItem from="1733407156012" duration="103000" />
+      <workItem from="1733407291353" duration="297000" />
+      <workItem from="1733417253148" duration="30000" />
+      <workItem from="1733417324818" duration="9951000" />
     </task>
     <task id="LOCAL-00001" summary="version 0 : creation de l'application utilisant jakarta et tomcat 11">
       <option name="closed" value="true" />
@@ -360,7 +365,15 @@
       <option name="project" value="LOCAL" />
       <updated>1733389043042</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="version 5 : login and manager employee without premission , not a admin and employe">
+      <option name="closed" value="true" />
+      <created>1733400732678</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1733400732678</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -384,6 +397,23 @@
     <MESSAGE value="version 2 : add regester page and reconfiggue tomcat" />
     <MESSAGE value="version 3 : i add  login page" />
     <MESSAGE value="version 4 : add dashboard.jsp" />
-    <option name="LAST_COMMIT_MESSAGE" value="version 4 : add dashboard.jsp" />
+    <MESSAGE value="version 5 : login and manager employee without premission , not a admin and employe" />
+    <option name="LAST_COMMIT_MESSAGE" value="version 5 : login and manager employee without premission , not a admin and employe" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/webapp/view/dashboardAdmin.jsp</url>
+          <line>22</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/DAO/UserDAO.java</url>
+          <line>63</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

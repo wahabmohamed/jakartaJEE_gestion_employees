@@ -10,6 +10,26 @@ public class UserBean implements Serializable {
     private int age;
     private String password;
     private String address;
+    private String role;
+
+    // ma9aditlax add dyala
+    private int matrucule;
+
+    public int getMatrucule() {
+        return matrucule;
+    }
+
+    public void setMatrucule(int matrucule) {
+        this.matrucule = matrucule;
+    }
+
+    public String getRole() {
+        return role;
+    }
+
+    public void setRole(String role) {
+        this.role = role;
+    }
 
     public UserBean() {
         // Public no-arg constructor
