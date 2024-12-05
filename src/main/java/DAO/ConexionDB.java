@@ -49,6 +49,10 @@ public class ConexionDB {
 
     // Delegate method for getting all salary slips
     public List<FicheSalaire> getAllSalaires() {
+
+//        System.out.println("getAllSalaires excuted");
+//        System.out.println(connectionDB.getAllSalaire());
+
         return connectionDB.getAllSalaire();
     }
 
@@ -56,6 +60,17 @@ public class ConexionDB {
     public void displaySalaires() {
         connectionDB.display_salaire();
     }
+
+    // Add the following methods in the ConexionDB class
+    public boolean removeSalaire(int numFiche) {
+        return connectionDB.remove(numFiche); // Implement method for removing salary in the database
+    }
+
+    // Implement updateSalaire if needed
+    public boolean updateSalaire(FicheSalaire ficheSalaire, int numFiche) {
+        return connectionDB.updateSalaire(ficheSalaire, numFiche); // Update salary in the database
+    }
+
 
 
 

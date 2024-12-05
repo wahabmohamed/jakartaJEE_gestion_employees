@@ -9,9 +9,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="09c830c1-e7dc-422f-a3bb-5556065c575e" name="Changes" comment="version 3 : i add  login page">
+    <list default="true" id="09c830c1-e7dc-422f-a3bb-5556065c575e" name="Changes" comment="version 4 : add dashboard.jsp">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/EmployeeServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/SalaireServlet.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/DAO/ConexionDB.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/DAO/ConexionDB.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/webapp/view/dashboard.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/dashboard.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/gestionEmployer.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/gestionEmployer.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/gestionSalaire.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/gestionSalaire.jsp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,8 +28,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
         <option value="Jsp File" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -54,34 +61,34 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_ADD_EXTERNAL_FILES": "true",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "Smart Tomcat.tomcat2.executor": "Run",
-    "Tomcat Server.Tomcat 11.0.1.executor": "Run",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/dell/.SmartTomcat/GestiionEmployee/GestiionEmployee",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Libraries",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;Smart Tomcat.tomcat2.executor&quot;: &quot;Run&quot;,
+    &quot;Tomcat Server.Tomcat 11.0.1.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Master-sdsi-s1/Architecture Logicial/tp/tp1/out/artifacts/tp1_jar/tp1.jar&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Problems&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   },
-  "keyToStringList": {
-    "ChangesTree.GroupingKeys": [
-      "directory",
-      "module"
+  &quot;keyToStringList&quot;: {
+    &quot;ChangesTree.GroupingKeys&quot;: [
+      &quot;directory&quot;,
+      &quot;module&quot;
     ]
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Smart Tomcat.tomcat2">
     <configuration default="true" type="Application" factoryName="Application">
       <module name="GestiionEmployee" />
@@ -266,9 +273,6 @@
       <option name="catalinaBase" value="C:\Users\dell\.SmartTomcat\GestiionEmployee\GestiionEmployee" />
       <option name="contextPath" value="/GestiionEmployee" />
       <option name="docBase" value="$PROJECT_DIR$/src/main/webapp" />
-      <option name="envOptions">
-        <map />
-      </option>
       <option name="extraClassPath" value="" />
       <option name="port" value="8081" />
       <option name="tomcatInfo">
@@ -306,7 +310,7 @@
       <updated>1733332033687</updated>
       <workItem from="1733332034815" duration="17549000" />
       <workItem from="1733382478992" duration="317000" />
-      <workItem from="1733384098319" duration="4746000" />
+      <workItem from="1733384098319" duration="13743000" />
     </task>
     <task id="LOCAL-00001" summary="version 0 : creation de l'application utilisant jakarta et tomcat 11">
       <option name="closed" value="true" />
@@ -340,7 +344,23 @@
       <option name="project" value="LOCAL" />
       <updated>1733387651600</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="version 4 : add dashboard.jsp">
+      <option name="closed" value="true" />
+      <created>1733389028751</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1733389028751</updated>
+    </task>
+    <task id="LOCAL-00006" summary="version 4 : add dashboard.jsp">
+      <option name="closed" value="true" />
+      <created>1733389043042</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1733389043042</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -363,6 +383,7 @@
     <MESSAGE value="version 1 : connexion a la base , et l'ajout de bean pour user" />
     <MESSAGE value="version 2 : add regester page and reconfiggue tomcat" />
     <MESSAGE value="version 3 : i add  login page" />
-    <option name="LAST_COMMIT_MESSAGE" value="version 3 : i add  login page" />
+    <MESSAGE value="version 4 : add dashboard.jsp" />
+    <option name="LAST_COMMIT_MESSAGE" value="version 4 : add dashboard.jsp" />
   </component>
 </project>
