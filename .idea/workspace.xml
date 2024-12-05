@@ -9,12 +9,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="09c830c1-e7dc-422f-a3bb-5556065c575e" name="Changes" comment="version 2 : add regester page and reconfiggue tomcat">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/LoginServlet.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/view/dashboard.jsp" afterDir="false" />
+    <list default="true" id="09c830c1-e7dc-422f-a3bb-5556065c575e" name="Changes" comment="version 3 : i add  login page">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/DAO/UserDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/DAO/UserDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/index.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/index.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/dashboard.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/dashboard.jsp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -309,7 +306,7 @@
       <updated>1733332033687</updated>
       <workItem from="1733332034815" duration="17549000" />
       <workItem from="1733382478992" duration="317000" />
-      <workItem from="1733384098319" duration="3445000" />
+      <workItem from="1733384098319" duration="4746000" />
     </task>
     <task id="LOCAL-00001" summary="version 0 : creation de l'application utilisant jakarta et tomcat 11">
       <option name="closed" value="true" />
@@ -335,7 +332,15 @@
       <option name="project" value="LOCAL" />
       <updated>1733387213450</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="version 3 : i add  login page">
+      <option name="closed" value="true" />
+      <created>1733387651600</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1733387651600</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -357,6 +362,7 @@
     <MESSAGE value="version 0 : creation de l'application utilisant jakarta et tomcat 11" />
     <MESSAGE value="version 1 : connexion a la base , et l'ajout de bean pour user" />
     <MESSAGE value="version 2 : add regester page and reconfiggue tomcat" />
-    <option name="LAST_COMMIT_MESSAGE" value="version 2 : add regester page and reconfiggue tomcat" />
+    <MESSAGE value="version 3 : i add  login page" />
+    <option name="LAST_COMMIT_MESSAGE" value="version 3 : i add  login page" />
   </component>
 </project>
