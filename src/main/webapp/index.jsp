@@ -40,6 +40,10 @@
       Login
     </button>
   </form>
+  <div class="text-red-500 text-center mt-2">
+    <%= request.getParameter("error") != null ? request.getParameter("error") : "" %>
+  </div>
+
   <!-- Registration Link -->
   <div class="text-center mt-4">
     <p class="text-gray-600">Don't have an account?</p>

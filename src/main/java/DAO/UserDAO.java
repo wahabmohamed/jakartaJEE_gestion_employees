@@ -55,5 +55,31 @@ public class UserDAO {
         return users;
     }
 
+    // Method to authenticate a user
+    public UserBean authenticateUser(String username, String password) {
+        String query = "SELECT * FROM user WHERE username = ? AND password = ?";
+        try (PreparedStatement stmt = connectionDB.getConnection().prepareStatement(query)) {
+            stmt.setString(1, username);
+            stmt.setString(2, password);
+
+            try (ResultSet rs = stmt.executeQuery()) {
+                if (rs.next()) {
+                    UserBean user = new UserBean();
+                    user.setUserID(rs.getInt("userID"));
+                    user.setUsername(rs.getString("username"));
+                    user.setEmail(rs.getString("email"));
+                    user.setAge(rs.getInt("age"));
+                    user.setPassword(rs.getString("password"));
+                    user.setAddress(rs.getString("address"));
+                    return user;
+                }
+            }
+        } catch (SQLException e) {
+            System.err.println("Error authenticating user: " + e.getMessage());
+        }
+        return null;
+    }
+
+
 
 }
