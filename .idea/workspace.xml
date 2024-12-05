@@ -9,11 +9,24 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="09c830c1-e7dc-422f-a3bb-5556065c575e" name="Changes" comment="version 0 : creation de l'application utilisant jakarta et tomcat 11">
-      <change afterPath="$PROJECT_DIR$/src/main/java/DAO/ConexionDB.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/DAO/UserDAO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/beans/UserBean.java" afterDir="false" />
+    <list default="true" id="09c830c1-e7dc-422f-a3bb-5556065c575e" name="Changes" comment="version 1 : connexion a la base , et l'ajout de bean pour user">
+      <change afterPath="$PROJECT_DIR$/.smarttomcat/GestiionEmployee/conf/catalina.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.smarttomcat/GestiionEmployee/conf/context.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.smarttomcat/GestiionEmployee/conf/jaspic-providers.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.smarttomcat/GestiionEmployee/conf/jaspic-providers.xsd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.smarttomcat/GestiionEmployee/conf/logging.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.smarttomcat/GestiionEmployee/conf/server.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.smarttomcat/GestiionEmployee/conf/tomcat-users.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.smarttomcat/GestiionEmployee/conf/tomcat-users.xsd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.smarttomcat/GestiionEmployee/conf/web.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/RegisterServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/view/error.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/view/registerPage.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/view/success.jsp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/index.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/index.jsp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,6 +36,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Jsp File" />
         <option value="Class" />
       </list>
     </option>
@@ -60,10 +74,11 @@
     "ASKED_ADD_EXTERNAL_FILES": "true",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "Smart Tomcat.tomcat2.executor": "Run",
     "Tomcat Server.Tomcat 11.0.1.executor": "Run",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/Master-sdsi-s1/Architecture Logicial/tp/tp1/out/artifacts/tp1_jar/tp1.jar",
+    "last_opened_file_path": "C:/Users/dell/.SmartTomcat/GestiionEmployee/GestiionEmployee",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -72,7 +87,7 @@
     "project.structure.last.edited": "Libraries",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices",
     "vue.rearranger.settings.migration": "true"
   },
   "keyToStringList": {
@@ -82,7 +97,7 @@
     ]
   }
 }]]></component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Smart Tomcat.tomcat2">
     <configuration default="true" type="Application" factoryName="Application">
       <module name="GestiionEmployee" />
       <method v="2">
@@ -257,6 +272,37 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="tomcat2" type="com.poratu.idea.plugins.tomcat">
+      <predefined_log_file enabled="true" id="Tomcat Localhost Log" />
+      <predefined_log_file enabled="true" id="Tomcat Access Log" />
+      <predefined_log_file id="Tomcat Catalina Log" />
+      <predefined_log_file id="Tomcat Manager Log" />
+      <predefined_log_file id="Tomcat Host Manager Log" />
+      <option name="catalinaBase" value="C:\Users\dell\.SmartTomcat\GestiionEmployee\GestiionEmployee" />
+      <option name="contextPath" value="/GestiionEmployee" />
+      <option name="docBase" value="$PROJECT_DIR$/src/main/webapp" />
+      <option name="envOptions">
+        <map />
+      </option>
+      <option name="extraClassPath" value="" />
+      <option name="port" value="8081" />
+      <option name="tomcatInfo">
+        <TomcatInfo>
+          <option name="name" value="Apache Tomcat/11.0.1" />
+          <option name="path" value="$PROJECT_DIR$/../../apache-tomcat-11.0.1" />
+          <option name="version" value="11.0.1.0" />
+        </TomcatInfo>
+      </option>
+      <option name="vmOptions" value="" />
+      <module name="GestiionEmployee" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Smart Tomcat.tomcat2" />
+      <item itemvalue="Tomcat Server.Tomcat 11.0.1" />
+    </list>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -273,7 +319,9 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1733332033687</updated>
-      <workItem from="1733332034815" duration="8638000" />
+      <workItem from="1733332034815" duration="17549000" />
+      <workItem from="1733382478992" duration="317000" />
+      <workItem from="1733384098319" duration="2824000" />
     </task>
     <task id="LOCAL-00001" summary="version 0 : creation de l'application utilisant jakarta et tomcat 11">
       <option name="closed" value="true" />
@@ -283,7 +331,15 @@
       <option name="project" value="LOCAL" />
       <updated>1733335822711</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="version 1 : connexion a la base , et l'ajout de bean pour user">
+      <option name="closed" value="true" />
+      <created>1733351656223</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1733351656223</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -303,6 +359,7 @@
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
     <MESSAGE value="version 0 : creation de l'application utilisant jakarta et tomcat 11" />
-    <option name="LAST_COMMIT_MESSAGE" value="version 0 : creation de l'application utilisant jakarta et tomcat 11" />
+    <MESSAGE value="version 1 : connexion a la base , et l'ajout de bean pour user" />
+    <option name="LAST_COMMIT_MESSAGE" value="version 1 : connexion a la base , et l'ajout de bean pour user" />
   </component>
 </project>
