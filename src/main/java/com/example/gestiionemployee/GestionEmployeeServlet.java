@@ -12,7 +12,7 @@ import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
 
 @WebServlet("/EmployeeServlet")
-public class EmployeeServlet extends HttpServlet {
+public class GestionEmployeeServlet extends HttpServlet {
     private ConexionDB dao;
 
     @Override
@@ -28,7 +28,9 @@ public class EmployeeServlet extends HttpServlet {
         try {
             switch (action) {
                 case "add":
+
                     int matricule= Integer.parseInt(request.getParameter("matricule"));
+
                     String nom = request.getParameter("nom");
                     String prenom = request.getParameter("prenom");
                     String adresse = request.getParameter("adresse");

@@ -13,14 +13,14 @@ public class UserBean implements Serializable {
     private String role;
 
     // ma9aditlax add dyala
-    private int matrucule;
+    private int matricule;
 
-    public int getMatrucule() {
-        return matrucule;
+    public int getMatricule() {
+        return matricule;
     }
 
-    public void setMatrucule(int matrucule) {
-        this.matrucule = matrucule;
+    public void setMatricule(int matricule) {
+        this.matricule = matricule;
     }
 
     public String getRole() {

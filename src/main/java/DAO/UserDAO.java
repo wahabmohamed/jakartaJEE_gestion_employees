@@ -23,7 +23,7 @@ public class UserDAO {
 
 
 
-        String query = "INSERT INTO user (username, email, age, password, address, role) VALUES (?, ?, ?, ?, ?, ?)";
+        String query = "INSERT INTO user (username, email, age, password, address, role,matricule) VALUES (?, ?, ?, ?, ?, ?,?)";
         try (PreparedStatement stmt = connectionDB.getConnection().prepareStatement(query)) {
             stmt.setString(1, user.getUsername());
             stmt.setString(2, user.getEmail());
@@ -31,6 +31,7 @@ public class UserDAO {
             stmt.setString(4, user.getPassword());
             stmt.setString(5, user.getAddress());
             stmt.setString(6, "user"); // Default role
+            stmt.setInt(7,user.getMatricule());
             stmt.executeUpdate();
             return true;
         } catch (SQLException e) {
@@ -55,6 +56,7 @@ public class UserDAO {
                 user.setPassword(rs.getString("password"));
                 user.setAddress(rs.getString("address"));
                 user.setRole(rs.getString("role")); // Set role
+                user.setMatricule(rs.getInt("matricule"));
                 users.add(user);
             }
         } catch (SQLException e) {
@@ -66,7 +68,7 @@ public class UserDAO {
 
     // Method to authenticate a user
     public UserBean authenticateUser(String username, String password) {
-        String query = "SELECT userID, username, email, age, password, address, role, matrucule FROM user WHERE username = ? AND password = ?";
+        String query = "SELECT userID, username, email, age, password, address, role, matricule FROM user WHERE username = ? AND password = ?";
         try (PreparedStatement stmt = connectionDB.getConnection().prepareStatement(query)) {
             stmt.setString(1, username);
             stmt.setString(2, password);
@@ -81,7 +83,7 @@ public class UserDAO {
                     user.setPassword(rs.getString("password"));
                     user.setAddress(rs.getString("address"));
                     user.setRole(rs.getString("role"));
-                    user.setMatrucule(rs.getInt("matrucule")); // Set matrucule
+                    user.setMatricule(rs.getInt("matricule")); // Set matrucule
                     return user;
                 }
             }
@@ -93,14 +95,14 @@ public class UserDAO {
 
 
     public Employee getEmployeeDetails(int matrucule) {
-        System.out.println("Querying employee with matrucule: " + matrucule);
-        String query = "SELECT * FROM employee WHERE matrucule = ?";
+        System.out.println("Querying employee with matricule: " + matrucule);
+        String query = "SELECT * FROM employee WHERE matricule = ?";
         try (PreparedStatement stmt = connectionDB.getConnection().prepareStatement(query)) {
             stmt.setInt(1, matrucule);
             try (ResultSet rs = stmt.executeQuery()) {
                 if (rs.next()) {
                     Employee employee = new Employee(
-                            rs.getInt("matrucule"),
+                            rs.getInt("matricule"),
                             rs.getString("nom"),
                             rs.getString("prenom"),
                             rs.getString("addresse")
@@ -143,6 +145,62 @@ public class UserDAO {
     }
 
 
+    // Method to update an existing user
+    public boolean updateUser(UserBean user) {
+        String query = "UPDATE user SET username = ?, email = ?, age = ?, address = ?, matricule = ? WHERE userID = ?";
+        try (PreparedStatement stmt = connectionDB.getConnection().prepareStatement(query)) {
+            stmt.setString(1, user.getUsername());
+            stmt.setString(2, user.getEmail());
+            stmt.setInt(3, user.getAge());
+            stmt.setString(4, user.getAddress());
+            stmt.setInt(5, user.getMatricule());
+            stmt.setInt(6, user.getUserID());
+
+            int rowsAffected = stmt.executeUpdate();
+            return rowsAffected > 0;
+        } catch (SQLException e) {
+            System.err.println("Error updating user: " + e.getMessage());
+            return false;
+        }
+    }
+
+    // Method to delete a user by ID
+    public boolean deleteUser(int userID) {
+        String query = "DELETE FROM user WHERE userID = ?";
+        try (PreparedStatement stmt = connectionDB.getConnection().prepareStatement(query)) {
+            stmt.setInt(1, userID);
+
+            int rowsAffected = stmt.executeUpdate();
+            return rowsAffected > 0;
+        } catch (SQLException e) {
+            System.err.println("Error deleting user: " + e.getMessage());
+            return false;
+        }
+    }
+
+    // Method to get a single user by ID (for update)
+    public UserBean getUserById(int userID) {
+        String query = "SELECT * FROM user WHERE userID = ?";
+        try (PreparedStatement stmt = connectionDB.getConnection().prepareStatement(query)) {
+            stmt.setInt(1, userID);
+
+            try (var rs = stmt.executeQuery()) {
+                if (rs.next()) {
+                    UserBean user = new UserBean();
+                    user.setUserID(rs.getInt("userID"));
+                    user.setUsername(rs.getString("username"));
+                    user.setEmail(rs.getString("email"));
+                    user.setAge(rs.getInt("age"));
+                    user.setAddress(rs.getString("address"));
+                    user.setMatricule(rs.getInt("matricule"));
+                    return user;
+                }
+            }
+        } catch (SQLException e) {
+            System.err.println("Error fetching user: " + e.getMessage());
+        }
+        return null;
+    }
 
 
 

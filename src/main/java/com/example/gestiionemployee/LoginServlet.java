@@ -51,7 +51,7 @@ public class LoginServlet extends HttpServlet {
                 } else if ("user".equalsIgnoreCase(user.getRole())) {
                     //HttpSession session = request.getSession();
                     //session.setAttribute("matrucule", user.getMatrucule());
-                    int matrucule = user.getMatrucule();
+                    int matrucule = user.getMatricule();
                     response.sendRedirect(request.getContextPath() + "/dashboardEmployee?matrucule=" + matrucule);
 
 

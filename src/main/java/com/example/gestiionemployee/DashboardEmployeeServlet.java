@@ -1,14 +1,12 @@
 package com.example.gestiionemployee;
 
 import DAO.UserDAO;
-import beans.UserBean;
 import jakarta.servlet.ServletConfig;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import jakarta.servlet.http.HttpSession;
 import src.database.ConnectionDB;
 import src.modules.Employee;
 import src.modules.FicheSalaire;

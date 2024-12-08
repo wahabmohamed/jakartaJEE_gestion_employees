@@ -15,7 +15,7 @@ import java.sql.Date;
 import java.util.List;
 
 @WebServlet("/SalaireServlet")
-public class SalaireServlet extends HttpServlet {
+public class GestionSalaireServlet extends HttpServlet {
     private ConexionDB dao;
 
     @Override

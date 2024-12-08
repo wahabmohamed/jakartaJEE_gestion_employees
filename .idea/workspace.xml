@@ -9,16 +9,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="09c830c1-e7dc-422f-a3bb-5556065c575e" name="Changes" comment="version 5 : login and manager employee without premission , not a admin and employe">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/DashboardEmployeeServlet.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/view/dashboardEmployee.jsp" afterDir="false" />
+    <list default="true" id="09c830c1-e7dc-422f-a3bb-5556065c575e" name="Changes" comment="version 6 : add and fix dashboard employee , also add admin dash but not fix">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/GestionUserServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/view/gestionUser.jsp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/DAO/ConexionDB.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/DAO/ConexionDB.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/DAO/UserDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/DAO/UserDAO.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/beans/UserBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/beans/UserBean.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/DashboardEmployeeServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/DashboardEmployeeServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/EmployeeServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/GestionEmployeeServlet.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/LoginServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/LoginServlet.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/dashboard.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/dashboardAdmin.jsp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/error.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/error.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/SalaireServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/GestionSalaireServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/dashboardAdmin.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/dashboardAdmin.jsp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,8 +29,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Jsp File" />
         <option value="Class" />
+        <option value="Jsp File" />
       </list>
     </option>
   </component>
@@ -315,7 +316,10 @@
       <workItem from="1733407156012" duration="103000" />
       <workItem from="1733407291353" duration="297000" />
       <workItem from="1733417253148" duration="30000" />
-      <workItem from="1733417324818" duration="9951000" />
+      <workItem from="1733417324818" duration="10735000" />
+      <workItem from="1733437654087" duration="2497000" />
+      <workItem from="1733491502724" duration="5474000" />
+      <workItem from="1733642437563" duration="1392000" />
     </task>
     <task id="LOCAL-00001" summary="version 0 : creation de l'application utilisant jakarta et tomcat 11">
       <option name="closed" value="true" />
@@ -373,7 +377,15 @@
       <option name="project" value="LOCAL" />
       <updated>1733400732678</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="version 6 : add and fix dashboard employee , also add admin dash but not fix">
+      <option name="closed" value="true" />
+      <created>1733429328990</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1733429328990</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -398,19 +410,20 @@
     <MESSAGE value="version 3 : i add  login page" />
     <MESSAGE value="version 4 : add dashboard.jsp" />
     <MESSAGE value="version 5 : login and manager employee without premission , not a admin and employe" />
-    <option name="LAST_COMMIT_MESSAGE" value="version 5 : login and manager employee without premission , not a admin and employe" />
+    <MESSAGE value="version 6 : add and fix dashboard employee , also add admin dash but not fix" />
+    <option name="LAST_COMMIT_MESSAGE" value="version 6 : add and fix dashboard employee , also add admin dash but not fix" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/main/webapp/view/dashboardAdmin.jsp</url>
-          <line>22</line>
+          <line>31</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/main/java/DAO/UserDAO.java</url>
-          <line>63</line>
+          <line>65</line>
           <option name="timeStamp" value="2" />
         </line-breakpoint>
       </breakpoints>
