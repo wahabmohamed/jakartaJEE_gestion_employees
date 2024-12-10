@@ -1,7 +1,5 @@
-<%@ page import="DAO.ConexionDB, src.modules.Employee, src.modules.FicheSalaire" %>
-<%@ page import="java.util.List" %>
-<%@ page import="src.database.ConnectionDB" %>
-<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -24,18 +22,6 @@
     </script>
 </head>
 <body class="bg-gray-50 text-gray-800 min-h-screen">
-<%
-    // Initialize the connection
-    ConnectionDB connectionDB = new ConnectionDB();
-    ConexionDB dao = new ConexionDB(connectionDB);
-
-    // Get the list of employees
-    List<Employee> employees = dao.getAllEmployees();
-
-    // Get the list of salary slips
-    List<FicheSalaire> salaires = dao.getAllSalaires();
-%>
-
 <div class="container mx-auto px-4 py-8">
     <header class="mb-10">
         <h1 class="text-4xl font-extrabold text-gray-900 mb-4">
@@ -58,9 +44,9 @@
                     <h2 class="text-xl font-bold text-gray-800">Gestion des Employés</h2>
                 </div>
                 <p class="text-gray-600 mb-4">
-                    Nombre total d'employés: <span class="font-bold text-brand-blue"><%= employees.size() %></span>
+                    Nombre total d'employés: <span class="font-bold text-brand-blue">${employeeCount}</span>
                 </p>
-                <a href="gestionEmployer.jsp" class="block w-full text-center bg-brand-blue text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                <a href="view/gestionEmployer.jsp" class="block w-full text-center bg-brand-blue text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
                     Gérer les Employés
                 </a>
             </div>
@@ -77,9 +63,9 @@
                     <h2 class="text-xl font-bold text-gray-800">Fiches de Salaire</h2>
                 </div>
                 <p class="text-gray-600 mb-4">
-                    Total fiches de salaire: <span class="font-bold text-brand-green"><%= salaires.size() %></span>
+                    Total fiches de salaire: <span class="font-bold text-brand-green">${salaireCount}</span>
                 </p>
-                <a href="gestionSalaire.jsp" class="block w-full text-center bg-brand-green text-white py-2 rounded-lg hover:bg-green-700 transition-colors">
+                <a href="view/gestionSalaire.jsp" class="block w-full text-center bg-brand-green text-white py-2 rounded-lg hover:bg-green-700 transition-colors">
                     Gérer les Salaires
                 </a>
             </div>
@@ -112,11 +98,11 @@
             <div class="space-y-2">
                 <div class="flex justify-between">
                     <span class="text-gray-600">Employés</span>
-                    <span class="font-bold text-brand-blue"><%= employees.size() %></span>
+                    <span class="font-bold text-brand-blue">${employeeCount}</span>
                 </div>
                 <div class="flex justify-between">
                     <span class="text-gray-600">Fiches de salaire</span>
-                    <span class="font-bold text-brand-green"><%= salaires.size() %></span>
+                    <span class="font-bold text-brand-green">${salaireCount}</span>
                 </div>
             </div>
         </div>

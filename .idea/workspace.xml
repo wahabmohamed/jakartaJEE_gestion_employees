@@ -9,17 +9,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="09c830c1-e7dc-422f-a3bb-5556065c575e" name="Changes" comment="version 6 : add and fix dashboard employee , also add admin dash but not fix">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/GestionUserServlet.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/view/gestionUser.jsp" afterDir="false" />
+    <list default="true" id="09c830c1-e7dc-422f-a3bb-5556065c575e" name="Changes" comment="Version 7: Added user management functionality and improved the admin dashboard interface.">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/StatistiqueServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/StatistiqueServletInterface.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/DAO/UserDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/DAO/UserDAO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/beans/UserBean.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/beans/UserBean.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/DashboardEmployeeServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/DashboardEmployeeServlet.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/EmployeeServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/GestionEmployeeServlet.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/LoginServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/LoginServlet.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/SalaireServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/gestiionemployee/GestionSalaireServlet.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/webapp/view/dashboardAdmin.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/dashboardAdmin.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/dashboardEmployee.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/dashboardEmployee.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/gestionEmployer.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/gestionEmployer.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/view/gestionSalaire.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/view/gestionSalaire.jsp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,8 +27,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
         <option value="Jsp File" />
+        <option value="Interface" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -71,13 +70,13 @@
     &quot;Tomcat Server.Tomcat 11.0.1.executor&quot;: &quot;Run&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Master-sdsi-s1/Architecture Logicial/tp/tp1&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Master-sdsi-s1/Architecture Logicial/tp/tp1/out/artifacts/tp1_jar/tp1.jar&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Problems&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
     &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
     &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;,
@@ -319,7 +318,11 @@
       <workItem from="1733417324818" duration="10735000" />
       <workItem from="1733437654087" duration="2497000" />
       <workItem from="1733491502724" duration="5474000" />
-      <workItem from="1733642437563" duration="1392000" />
+      <workItem from="1733642437563" duration="4199000" />
+      <workItem from="1733676420848" duration="575000" />
+      <workItem from="1733683696975" duration="4959000" />
+      <workItem from="1733749455402" duration="2045000" />
+      <workItem from="1733825582523" duration="672000" />
     </task>
     <task id="LOCAL-00001" summary="version 0 : creation de l'application utilisant jakarta et tomcat 11">
       <option name="closed" value="true" />
@@ -385,7 +388,15 @@
       <option name="project" value="LOCAL" />
       <updated>1733429328990</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="Version 7: Added user management functionality and improved the admin dashboard interface.">
+      <option name="closed" value="true" />
+      <created>1733644029496</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1733644029496</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -411,14 +422,15 @@
     <MESSAGE value="version 4 : add dashboard.jsp" />
     <MESSAGE value="version 5 : login and manager employee without premission , not a admin and employe" />
     <MESSAGE value="version 6 : add and fix dashboard employee , also add admin dash but not fix" />
-    <option name="LAST_COMMIT_MESSAGE" value="version 6 : add and fix dashboard employee , also add admin dash but not fix" />
+    <MESSAGE value="Version 7: Added user management functionality and improved the admin dashboard interface." />
+    <option name="LAST_COMMIT_MESSAGE" value="Version 7: Added user management functionality and improved the admin dashboard interface." />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/main/webapp/view/dashboardAdmin.jsp</url>
-          <line>31</line>
+          <line>24</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">

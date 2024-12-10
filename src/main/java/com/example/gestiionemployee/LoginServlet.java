@@ -47,7 +47,7 @@ public class LoginServlet extends HttpServlet {
 
                 // Redirect based on the role
                 if ("admin".equalsIgnoreCase(user.getRole())) {
-                    response.sendRedirect("view/dashboardAdmin.jsp");
+                    response.sendRedirect(request.getContextPath() +"/dashboardAdmin");
                 } else if ("user".equalsIgnoreCase(user.getRole())) {
                     //HttpSession session = request.getSession();
                     //session.setAttribute("matrucule", user.getMatrucule());
